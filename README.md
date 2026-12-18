@@ -4,9 +4,10 @@ Prototipo en Python 2 que propone una enfermedad canina con un agrupamiento de s
 
 | Dato | Detalle |
 |---|---|
-| Trabajo de grado | Análisis comparativo de dos sistemas expertos enfocados en el diagnóstico clínico veterinario de enfermedades que se pueden observar en los caninos (ACSEDVEC) |
-| Autores | Carlos Andrés Cabrera Matabajoy, Christian David Noreña Valencia, Joshua David Triana Madrid |
-| Director | Carlos Andrés Delgado Saavedra |
+| Trabajo de grado | Análisis comparativo de dos sistemas expertos para el apoyo diagnóstico veterinario en los caninos (ACODSEVEC) |
+| Autores | Carlos Andrés Cabrera Matabajoy, Christian David Noreña Valencia |
+| Director | Joshua David Triana Madrid |
+| Codirector | Carlos Andrés Delgado Saavedra |
 | Universidad y programa | Universidad del Valle, sede Tuluá. Ingeniería de Sistemas |
 | Año | 2016 |
 | Repositorios del trabajo | [C02-Acodsevec](https://github.com/cardel-trabajos-de-grado/C02-Acodsevec): clasificador en Java con conteo de síntomas<br>[C02-TFIDFAcodsevec](https://github.com/cardel-trabajos-de-grado/C02-TFIDFAcodsevec): variante con pesos TF-IDF<br>[C02-TFIDFAcodsevecGUI](https://github.com/cardel-trabajos-de-grado/C02-TFIDFAcodsevecGUI): variante TF-IDF con pantalla de diagnóstico<br>[C02-RLMacodsevec](https://github.com/cardel-trabajos-de-grado/C02-RLMacodsevec): prototipo en Python con regresión lineal múltiple |
@@ -14,9 +15,9 @@ Prototipo en Python 2 que propone una enfermedad canina con un agrupamiento de s
 
 ## De qué trata
 
-El trabajo compara dos sistemas expertos para el diagnóstico clínico veterinario en perros. La descripción general, con las enfermedades y los datos, está en [C02-Acodsevec](https://github.com/cardel-trabajos-de-grado/C02-Acodsevec).
+El trabajo compara una red neuronal y un clasificador de documentos para apoyar el diagnóstico veterinario en perros. La descripción general, con las enfermedades, los datos y los resultados, está en [C02-Acodsevec](https://github.com/cardel-trabajos-de-grado/C02-Acodsevec).
 
-Este repositorio sigue un camino distinto al de las aplicaciones en Java: en lugar de medir similitudes entre vectores, agrupa los síntomas y evalúa una ecuación de regresión. Es también el primero de los cuatro por fecha de desarrollo, julio de 2016.
+Este repositorio contiene un prototipo que el documento del trabajo no describe. Sigue un camino distinto al de las aplicaciones en Java: en lugar de medir similitudes entre vectores, agrupa los síntomas y evalúa una ecuación de regresión. Es también el primero de los cuatro por fecha de desarrollo, julio de 2016.
 
 ## Cómo funciona
 
@@ -62,6 +63,7 @@ El caso que se evalúa está escrito en `main()`. Para probar otro se cambian lo
 
 ## Limitaciones
 
+- El documento no reporta resultados de este prototipo, y varias de sus enfermedades no están entre las once del trabajo.
 - Los pesos y los datos de las regresiones están escritos en el código, sin indicar su origen.
 - Giardiasis y parvovirosis tienen el mismo valor de referencia, así que la regresión no las distingue.
 - Los comentarios del autor señalan casos con porcentajes bajos y un criterio de desempate pendiente.
